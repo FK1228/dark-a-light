@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+.container {
+    position: relative;
+    background: #f0f3fd;
+    color: #333;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px 10%;
+    display: flex;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 600;
+    margin-right: auto;
+    color: inherit;
+}
+
+.navbar a {
+    font-size: 18px;
+    font-weight: 500;
+    margin-right: 35px;
+    color: inherit;
+}
+
+.navbar a.active,
+.navbar a:hover {
+    color: #37a1f2;
+}
+
+.toggle-icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.toggle-icon.disabled {
+    pointer-events: none;
+}
+
+.home {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 10% 0;
+}
+
+.home-img img {
+    position: absolute;
+    right: 30px;
+    bottom: 0;
+    width: 45%;
+}
+
+#dark-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #15202b;
+    color: #f0f3fd;
+}
+
+#dark-container .logo,
+#dark-container .navbar a {
+    color: #f0f3fd;
+}
+
+#container,
+#dark-container {
+    clip-path: circle(0% at 0 0);
+    transition-delay: 1.5s;
+}
+
+/* ❗ จุดนี้ผิดเดิม ต้องแก้ */
+#container.active,
+#dark-container.active {
+    z-index: 1;
+    clip-path: circle(150% at 0 0);
+    transition: 1.5s cubic-bezier(0.645, 0.045, 0.0355, 1);
+    transition-delay: 0s;
+}
+
+.social-media a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #37a1f2;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    font-size: 20px;
+    color: #37a1f2;
+    margin: 5px 15px 25px 0;
+    transition: .5s;
+}
+
+.social-media a:hover {
+    background: #37a1f2;
+    color: #f0f3fd;
+}
+.btn {
+    display: inline-block;
+    padding: 11px 32px;
+    background: #37a1f2;
+    border: 2px solid #37a1f2;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    font-size: 16px;
+    color: #f0f3fd;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: .5s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #37a1f2;
+}
